@@ -68,9 +68,8 @@ import IconScale from './components/icons/IconScale.vue'
         <IconScale /> Imprint
       </template>
       <template #imprint>
-        <small>Angaben gemäß § 5 TMG</small>
         <div>
-          Jonas Schneider • Sandweg 14a • 35745 Herborn • Deutschland <br>
+          Jonas Schneider • Deutschland <br>
           mail@joothly.me • https://joothly.me
         </div>
       </template>
